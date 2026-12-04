@@ -5,5 +5,6 @@ Open-source tools for everyday tasks and engineering, plus original games.
 | What you want to do | Project | Interface | Status |
 | --- | --- | --- | --- |
 | Compare package versions in two Yocto image manifests | [Yocto Image Diff](https://github.com/sciverse-works/yocto-image-diff) | Python CLI | Published prototype |
+| Find duplicate files in a directory | [File Dupe Scan](https://github.com/sciverse-works/file-dupe-scan) | Python CLI | Published prototype |
 
 Each published project has its own repository, usage guide, and issue tracker.
