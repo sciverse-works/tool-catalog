@@ -5,6 +5,7 @@ Open-source tools for everyday tasks and engineering, plus original games.
 | What you want to do | Project | Interface | Status |
 | --- | --- | --- | --- |
 | Compare package versions in two Yocto image manifests | [Yocto Image Diff](https://github.com/sciverse-works/yocto-image-diff) | Python CLI | Published prototype |
+| Verify a file against an expected SHA-256 checksum | [Checksum Check](https://github.com/sciverse-works/checksum-check) | Python CLI | Published prototype |
 | Compare files in two directory trees | [Folder Diff](https://github.com/sciverse-works/folder-diff) | Python CLI | Published prototype |
 | Find the largest files in a directory tree | [Largest Files](https://github.com/sciverse-works/largest-files) | Python CLI | Published prototype |
 | Compare two JSON configuration files | [JSON Config Diff](https://github.com/sciverse-works/json-config-diff) | Python CLI | Published prototype |
