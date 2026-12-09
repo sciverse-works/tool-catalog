@@ -5,6 +5,7 @@ Open-source tools for everyday tasks and engineering, plus original games.
 | What you want to do | Project | Interface | Status |
 | --- | --- | --- | --- |
 | Compare package versions in two Yocto image manifests | [Yocto Image Diff](https://github.com/sciverse-works/yocto-image-diff) | Python CLI | Published prototype |
+| Join PCM WAV clips and export a timeline | [WAV Assembly](https://github.com/sciverse-works/wav-assembly) | Python CLI | Published prototype |
 | Compare C/C++ compilation databases | [Build Command Diff](https://github.com/sciverse-works/build-command-diff) | Python CLI | Published prototype |
 | Verify a file against an expected SHA-256 checksum | [Checksum Check](https://github.com/sciverse-works/checksum-check) | Python CLI | Published prototype |
 | Compare files in two directory trees | [Folder Diff](https://github.com/sciverse-works/folder-diff) | Python CLI | Published prototype |
